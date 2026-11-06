@@ -288,22 +288,22 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "i133.jpg"
         },
          {
-            "codigo": "ci134",
+            "codigo": "i134",
             "titulo": "Tutubi Patrol 2: Si Popoy Palay At ang mga damo",
             "autor": "Tutubi Patrol Team",
-            "genero": "Cuento Infantil ",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "ci134.jpg"
+            "imagen_portada": "i134.jpg"
         },
         {
-            "codigo": "li135",
+            "codigo": "i135",
             "titulo": "muertos de susto",
             "autor": "Maria Fernanda Paz Castillo",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "li135.jpg"
+            "imagen_portada": "i135.jpg"
         },
          {
             "codigo": "ie136",
@@ -342,13 +342,13 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "rc139.jpg"
         },
          {
-            "codigo": "li140",
+            "codigo": "i140",
             "titulo": "Munting Sinag Araw",
             "autor": "Gloria Villaraza Guzman",
-            "genero": "Cuento Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "li140.jpg"
+            "imagen_portada": "i140.jpg"
         },
          {
             "codigo": "ct141",
@@ -370,9 +370,9 @@ if "libros_db" not in st.session_state:
         },
         {
             "codigo": "i143",
-            "titulo": "Muting Patak Ulan (A Little Raindrop)",
+            "titulo": "Muting Patak Ulan (A Little Raindrop) bilingue",
             "autor": "Gloria Villaraza Guzman",
-            "genero": "Infantil, bilingüe",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "i143.jpg"
@@ -423,19 +423,19 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "i148.jpg"
         },
         {
-            "codigo": "ml149",
+            "codigo": "m149",
             "titulo": "Simbad(De Los Cuentos De Las Mil Y Una Noches)",
             "autor": "Ludmila Zeman",
-            "genero": "Mitologia Y Leyendas",
+            "genero": "Mitologia",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "ml149.jpg"
+            "imagen_portada": "m149.jpg"
         },
          {
             "codigo": "i150",
-            "titulo": "Si Pilandok Sa Kaharian Sa Dagat",
+            "titulo": "Si Pilandok Sa Kaharian Sa Dagat(bilingue)",
             "autor": "Victoria Añonuevo",
-            "genero": "Infantil Bilingüe",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "i150.jpg"
@@ -639,13 +639,13 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "li172.jpg"
         },
          {
-            "codigo": "ml173",
+            "codigo": "m173",
             "titulo": "America Cuenta Sus Mitos",
             "autor": "Flor Romero",
-            "genero": "Mitologia, Leyendas",
+            "genero": "mitologia",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "ml173.jpg"
+            "imagen_portada": "m173.jpg"
         },
          {
             "codigo": "e174",
