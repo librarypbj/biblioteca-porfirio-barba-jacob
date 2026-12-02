@@ -1362,7 +1362,7 @@ if "libros_db" not in st.session_state:
             "codigo": "n252",
             "titulo": "Nani Chocolate Y Paco Cuatrojos",
             "autor": "Nora Carbonell",
-            "genero": "Narratvo",
+            "genero": "Narrativo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "n252.jpg"
