@@ -2280,5 +2280,4 @@ else:
                             st.image(img_rel[0], use_container_width=True)
                         st.markdown(f"**{rel['titulo']}**")
                         st.caption(rel["autor"])
-    else:
-        st.warning(f"❌ No encontramos ningún libro que coincida con '{busqueda}' en este género.")
+    
