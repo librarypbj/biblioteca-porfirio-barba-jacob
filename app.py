@@ -705,7 +705,7 @@ if "libros_db" not in st.session_state:
             "codigo": "ep180",
             "titulo": "Le Sanglot De L'homme Blanc",
             "autor": "Pascal Bruckner",
-            "genero": "Ensayo Politico",
+            "genero": "Ensayo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "ep180.jpg"
