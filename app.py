@@ -198,40 +198,40 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "mf123.jpg"
         },
      {
-            "codigo": "i124",
+            "codigo": "ci124",
             "titulo": "Ahora Rio..Ya No Lloro",
             "autor": "Patricia Salazar Patiño",
             "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "i124.jpg"
+            "imagen_portada": "ci124.jpg"
         },
          {
-            "codigo": "i125",
+            "codigo": "ci125",
             "titulo": "Tutubi Patrol 10: Si Padrong Pato at Ang Matalinong Kuwago",
             "autor": "Ben s. Alba",
             "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "i125.jpg"
+            "imagen_portada": "ci125.jpg"
         },
          {
-            "codigo": "i126",
+            "codigo": "ci126",
             "titulo": "There's a Duwende in my Brother's Soup",
             "autor": "Clara Saguisag",
             "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "i126.jpg"
+            "imagen_portada": "ci126.jpg"
         },
          {
-            "codigo": "i127",
+            "codigo": "ci127",
             "titulo": "The Spectacular Tree",
             "autor": "Robert Gunnar Magnuson",
             "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "i127.jpg"
+            "imagen_portada": "ci127.jpg"
         },
      {
             "codigo": "ri128",
@@ -252,22 +252,22 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "li129.jpg"
         },
          {
-            "codigo": "i130",
+            "codigo": "ci130",
             "titulo": "Tutubi Patrol 8:Si Bumbi Bubuyog at ang mga Alitaptap",
             "autor": "Timmy l. Cruz & Luis P. Gatmaitan",
             "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "i130.jpg"
+            "imagen_portada": "ci130.jpg"
         },
          {
-            "codigo": "ct131",
+            "codigo": "ci131",
             "titulo": "Si Pilandok at ang  Manok Na Nangingitlog ng Ginto",
             "autor": "Victoria Anonuevo",
             "genero": "Cuento infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "ct131.jpg"
+            "imagen_portada": "ci131.jpg"
         },
          {
             "codigo": "a132",
@@ -351,13 +351,13 @@ if "libros_db" not in st.session_state:
             "imagen_portada": "i140.jpg"
         },
          {
-            "codigo": "ct141",
+            "codigo": "ci141",
             "titulo": "Si Pilandok Sa Pulo Ng Pawikan",
             "autor": "Victoria Anonuevo",
             "genero": "Cuento infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
-            "imagen_portada": "ct141.jpg"
+            "imagen_portada": "ci141.jpg"
         },
         {
             "codigo": "i142",
