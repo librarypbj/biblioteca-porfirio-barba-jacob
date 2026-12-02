@@ -381,7 +381,7 @@ if "libros_db" not in st.session_state:
             "codigo": "e144",
             "titulo": "When I Cross The Street",
             "autor": "Lin Acacio Flores",
-            "genero": "Educativo, bilingüe",
+            "genero": "Educativo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "e144.jpg"
