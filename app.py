@@ -471,7 +471,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fh154",
             "titulo": "Wide Sargasso Sea",
             "autor": "Jean Rhys",
-            "genero": "Ficcion Historica",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fh154.jpg"
