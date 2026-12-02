@@ -282,7 +282,7 @@ if "libros_db" not in st.session_state:
             "codigo": "i133",
             "titulo": "May Pera Sa Basura",
             "autor": "Antonio Lamberto",
-            "genero": "Literatura Infantil, Didactica",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "i133.jpg"
