@@ -507,7 +507,7 @@ if "libros_db" not in st.session_state:
             "codigo": "av158",
             "titulo": "Juventud En Extasis",
             "autor": "Carlos Cuauhtemoc Sanchez",
-            "genero": "Autoayuda, Valores",
+            "genero":"Valores",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "av158.jpg"
