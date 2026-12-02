@@ -444,7 +444,7 @@ if "libros_db" not in st.session_state:
             "codigo": "cf151",
             "titulo": "Star Wars:Tatooine Adventures",
             "autor": "Clare Hibbert",
-            "genero": "Ciencia Ficcion",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "cf151.jpg"
@@ -1038,7 +1038,7 @@ if "libros_db" not in st.session_state:
             "codigo": "cf216",
             "titulo": "Detectives Del ADN",
             "autor": "Angela Posada-Swafford",
-            "genero": "Ciencia Ficcion",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "cf216.jpg"
