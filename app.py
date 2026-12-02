@@ -462,7 +462,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fd153",
             "titulo": "Billy Elliot",
             "autor": "Melvin Burgess",
-            "genero": "Ficcion Dramática",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fd153.jpg"
@@ -516,7 +516,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fc159",
             "titulo": "Cancion De Navidad & El Poseido",
             "autor": "Charles Dickens",
-            "genero": "Ficcion Clasica",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fc159.jpg"
@@ -525,7 +525,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fh160",
             "titulo": "Tiempo De Heroes",
             "autor": "Anabel Saiz Ripoll",
-            "genero": "Ficcion Historica",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fh160.jpg"
@@ -579,7 +579,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fp166",
             "titulo": "El Largo Adios",
             "autor": "Raymond Chandler",
-            "genero": "Ficcion Policiaca",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fp166.jpg"
@@ -606,7 +606,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fp169",
             "titulo": "Reflejos En Tus Ojos Dorados",
             "autor": "Carson McCullers",
-            "genero": "Ficcion Psicologica",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fp169.jpg"
@@ -615,7 +615,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fj170",
             "titulo": "Stone Cold",
             "autor": "Robert Swindells",
-            "genero": "Ficcion Juvenil",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fj170.jpg"
@@ -714,7 +714,7 @@ if "libros_db" not in st.session_state:
             "codigo": "fh181",
             "titulo": "The Doctor's Wife",
             "autor": "Sawako Arriyoshi",
-            "genero": "Ficcion Historica",
+            "genero": "Ficcion",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "fh181.jpg"
