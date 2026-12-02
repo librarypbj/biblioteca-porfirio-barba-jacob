@@ -246,7 +246,7 @@ if "libros_db" not in st.session_state:
             "codigo": "li129",
             "titulo": "Papel de liha/Sandpaper",
             "autor": "Ompong Remigio",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "li129.jpg"
@@ -633,7 +633,7 @@ if "libros_db" not in st.session_state:
             "codigo": "li172",
             "titulo": "Las Palabras Del Abuelo",
             "autor": "Conchita Penilla Cespedes",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "li172.jpg"
@@ -678,7 +678,7 @@ if "libros_db" not in st.session_state:
             "codigo": "li177",
             "titulo": "Los Pigemeos",
             "autor": "Nathaniel Hawthorne",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "li177.jpg"
@@ -795,7 +795,7 @@ if "libros_db" not in st.session_state:
             "codigo": "li189",
             "titulo": "¡Y Todo Por Este Colegio!",
             "autor": "Juan Gomez",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "li189.jpg"
@@ -867,7 +867,7 @@ if "libros_db" not in st.session_state:
             "codigo": "li197",
             "titulo": "Soloman",
             "autor": "Ramon Garcia Dominguez",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "li197.jpg"
@@ -876,7 +876,7 @@ if "libros_db" not in st.session_state:
             "codigo": "li198",
             "titulo": "Piper Reed, Navy Brat",
             "autor": "Kimberly Willis Holt",
-            "genero": "Literatura Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "li198.jpg"
