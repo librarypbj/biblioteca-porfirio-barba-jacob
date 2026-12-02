@@ -408,7 +408,7 @@ if "libros_db" not in st.session_state:
             "codigo": "i147",
             "titulo": "El Soldadito de Plomo",
             "autor": "Hans Christian Andersen",
-            "genero": "Literatura Clasica Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "i147.jpg"
