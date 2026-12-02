@@ -624,7 +624,7 @@ if "libros_db" not in st.session_state:
             "codigo": "cp171",
             "titulo": "Desterrados",
             "autor": "Alfredo Molano Bravo",
-            "genero": "Crónica Periodística",
+            "genero": "Cronica Periodistica",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "cp171.jpg"
