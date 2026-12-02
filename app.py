@@ -183,7 +183,7 @@ if "libros_db" not in st.session_state:
             "codigo": "f122",
             "titulo": "¡Que el Lobo se Muere",
             "autor": "Antonio Rodriguez Almodovar",
-            "genero": "Fabula,Cuento Popular tradicional",
+            "genero": "Fabula",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "f122.jpg"
