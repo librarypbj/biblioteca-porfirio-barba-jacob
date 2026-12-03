@@ -804,7 +804,7 @@ if "libros_db" not in st.session_state:
             "codigo": "lv190",
             "titulo": "Polish Cities",
             "autor": "Philip Ward",
-            "genero": "Literatura de Viajes",
+            "genero": "Guia de Viajes",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "lv190.jpg"
