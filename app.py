@@ -45,7 +45,7 @@ if "libros_db" not in st.session_state:
             "codigo": "h106",
             "titulo": "La Cali que yo conocí",
             "autor": "José Ignacio Claros V.",
-            "genero": "Historia",
+            "genero": "Historico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "h106.jpg"
@@ -65,7 +65,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nj108",
             "titulo": "El Tesoro de la Pordiosera",
             "autor": "Julia Mercedes Castilla",
-            "genero": "Narrativa Juvenil",
+            "genero": "Juvenil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nj108.jpg"
@@ -120,7 +120,7 @@ if "libros_db" not in st.session_state:
             "codigo": "na115",
             "titulo": "¿Quien Dice que no a las Drogas?",
             "autor": "Ricardo Alcantara",
-            "genero": "Novela de Aprendizaje",
+            "genero": "juvenil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "na115.jpg"
@@ -138,7 +138,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nh117",
             "titulo": "Ramses the song Light ",
             "autor": "Christian Jacq",
-            "genero": "Novela Historica",
+            "genero": "Historico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nh117.jpg"
@@ -237,7 +237,7 @@ if "libros_db" not in st.session_state:
             "codigo": "ri128",
             "titulo": "Diola: Ang Bayani Ng Philippine Eagle",
             "autor": "Mary Ann Ordinario Floresta & Yasmin s.ong",
-            "genero": "Relato Infantil Ilustrado, bilingüe",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "ri128.jpg"
@@ -327,7 +327,7 @@ if "libros_db" not in st.session_state:
             "codigo": "ni138",
             "titulo": "Cara de Chancho",
             "autor": "Anna Lavatelli",
-            "genero": "Novela Infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "ni138.jpg"
@@ -498,7 +498,7 @@ if "libros_db" not in st.session_state:
             "codigo": "pe157",
             "titulo": "Obra Literaria De Jorge Gaitan Duran",
             "autor": "Jorge Gaitan Duran",
-            "genero": "Poesia, Ensayo",
+            "genero": "Ensayo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "pe157.jpg"
@@ -597,7 +597,7 @@ if "libros_db" not in st.session_state:
             "codigo": "np168",
             "titulo": "La Serpiente Emplumada",
             "autor": "D, H. Lawrence",
-            "genero": "Novela Politica",
+            "genero": "politica",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "np168.jpg"
@@ -723,7 +723,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nc182",
             "titulo": "El Tercer Patio",
             "autor": "Adolfo Mendez Vides",
-            "genero": "Novela Contemporanea",
+            "genero": "Narrativo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nc182.jpg"
@@ -858,7 +858,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nc196",
             "titulo": "Las Mil Y Una Noches",
             "autor": "Anonimo",
-            "genero": "Narrativa Clasica",
+            "genero": "Narrativo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nc196.jpg"
@@ -1074,7 +1074,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nj220",
             "titulo": "Flora, La Desconocida Del Espacio",
             "autor": "Pierre-Marie Beaude",
-            "genero": "Novela Juvenil",
+            "genero": "Juvenil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nj220.jpg"
@@ -1137,7 +1137,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nj227",
             "titulo": "La Habitacion Del Lobo",
             "autor": "Gabriele Clima",
-            "genero": "Novela Juvenil",
+            "genero": "Juvenil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nj227.jpg"
@@ -1182,7 +1182,7 @@ if "libros_db" not in st.session_state:
             "codigo": "nj232",
             "titulo": "Momo",
             "autor": "Michael Ende",
-            "genero": "Novela Juvenil",
+            "genero": "Juvenil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "nj232.jpg"
