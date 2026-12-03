@@ -192,7 +192,7 @@ if "libros_db" not in st.session_state:
             "codigo": "mf123",
             "titulo": "Ang Alamat ng Palay",
             "autor": "Victoria Anonuevo",
-            "genero": "Mitologia Filipina",
+            "genero": "leyenda",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "mf123.jpg"
@@ -318,7 +318,7 @@ if "libros_db" not in st.session_state:
             "codigo": "pe137",
             "titulo": "Divina Comedia",
             "autor": "Dante Alighieri",
-            "genero": "Literatura Universal",
+            "genero": "poema epico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "pe137.jpg"
@@ -687,7 +687,7 @@ if "libros_db" not in st.session_state:
             "codigo": "mc178",
             "titulo": "La Odisea",
             "autor": "Homero",
-            "genero": "Mitologia Clásica",
+            "genero": "epico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "mc178.jpg"
@@ -912,7 +912,7 @@ if "libros_db" not in st.session_state:
             "codigo": "lc202",
             "titulo": "Don Quijote De La Mancha",
             "autor": "Miguel De Cervantes Saavedra",
-            "genero": "Literatura Clasica",
+            "genero": "narrativo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "lc202.jpg"
