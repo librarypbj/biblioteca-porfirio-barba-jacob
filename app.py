@@ -318,7 +318,7 @@ if "libros_db" not in st.session_state:
             "codigo": "pe137",
             "titulo": "Divina Comedia",
             "autor": "Dante Alighieri",
-            "genero": "Poema Épico",
+            "genero": "Poema Epico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "pe137.jpg"
