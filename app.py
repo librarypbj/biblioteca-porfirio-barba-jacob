@@ -597,7 +597,7 @@ if "libros_db" not in st.session_state:
             "codigo": "np168",
             "titulo": "La Serpiente Emplumada",
             "autor": "D, H. Lawrence",
-            "genero": "politica",
+            "genero": "Politica",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "np168.jpg"
@@ -642,7 +642,7 @@ if "libros_db" not in st.session_state:
             "codigo": "m173",
             "titulo": "America Cuenta Sus Mitos",
             "autor": "Flor Romero",
-            "genero": "mitologia",
+            "genero": "Mitologia",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "m173.jpg"
@@ -687,7 +687,7 @@ if "libros_db" not in st.session_state:
             "codigo": "mc178",
             "titulo": "La Odisea",
             "autor": "Homero",
-            "genero": "epico",
+            "genero": "Epico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "mc178.jpg"
