@@ -264,7 +264,7 @@ if "libros_db" not in st.session_state:
             "codigo": "ci131",
             "titulo": "Si Pilandok at ang  Manok Na Nangingitlog ng Ginto",
             "autor": "Victoria Anonuevo",
-            "genero": "Cuento infantil",
+            "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "ci131.jpg"
@@ -318,7 +318,7 @@ if "libros_db" not in st.session_state:
             "codigo": "pe137",
             "titulo": "Divina Comedia",
             "autor": "Dante Alighieri",
-            "genero": "poema epico",
+            "genero": "Poema Épico",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "pe137.jpg"
@@ -354,7 +354,7 @@ if "libros_db" not in st.session_state:
             "codigo": "ci141",
             "titulo": "Si Pilandok Sa Pulo Ng Pawikan",
             "autor": "Victoria Anonuevo",
-            "genero": "Cuento infantil",
+            "genero": "Cuento Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "ci141.jpg"
@@ -363,7 +363,7 @@ if "libros_db" not in st.session_state:
             "codigo": "i142",
             "titulo": "The Elephant's Tale",
             "autor": "Avril Rowlands",
-            "genero": "infantil",
+            "genero": "Infantil",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "i142.jpg"
