@@ -309,7 +309,7 @@ if "libros_db" not in st.session_state:
             "codigo": "ie136",
             "titulo": "¿Que Puedes Encontrar? En la Naturaleza",
             "autor": "Coleccion Muchos Animales Para Ver Y Nombrar",
-            "genero": "Interactivo Estimulacion",
+            "genero": "Interactivo",
             "disponible_fisico": True,
             "archivo_interno": "",
             "imagen_portada": "ie136.jpg"
